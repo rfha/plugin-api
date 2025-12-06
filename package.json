@@ -1,0 +1,26 @@
+{
+  "name": "@rfha/plugin-api",
+  "version": "0.1.0",
+  "description": "Shared plugin API definitions for the demo plugin system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rfha/plugin-api.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
